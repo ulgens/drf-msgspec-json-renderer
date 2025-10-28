@@ -7,10 +7,10 @@ readme = "README.md"
 packages = [{include = "drf_msgspec_json"}]
 
 [tool.poetry.dependencies]
-python = "^3.8"
-django = "^3.2"
-djangorestframework = "^3.14.0"
-msgspec = "^0.11.0"
+python = ">3.13"
+django = ">5.2"
+djangorestframework = ">3.14.0"
+msgspec = ">0.11.0"
 
 
 [build-system]
